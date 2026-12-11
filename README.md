@@ -1,5 +1,10 @@
 # Discord Bot Setup for Active Developer Badge
 
+[![Status](https://img.shields.io/badge/status-stable-b7791f?style=flat-square)](#)
+[![Written in](https://img.shields.io/badge/written%20in-JavaScript-b7791f?style=flat-square)](#)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
+[![Discord user](https://img.shields.io/badge/Discord-%40mogelpeter-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
+
 ## Introduction
 
 This guide will walk you through setting up a Discord bot to earn the Active Developer Badge. This version uses environment variables instead of config.json for improved security.
